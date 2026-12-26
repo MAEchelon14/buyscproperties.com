@@ -2,7 +2,7 @@
 
 ## Company Overview
 
-Carolina Real Estate Investment Group (CREIG)
+Buy SC Properties (brand). Brokerage of record: Carolina Real Estate Investment Group LLC, shown only in the footer license line.
 
 Owners:
 - Jimmy Skipper
@@ -13,7 +13,7 @@ https://buyscproperties.com
 
 Mission:
 
-Carolina Real Estate Investment Group helps property owners, investors, and business owners buy, sell, lease, renovate, and reposition real estate throughout South Carolina.
+Buy SC Properties helps property owners, investors, and business owners buy, sell, lease, renovate, and reposition real estate throughout South Carolina.
 
 The company combines investment experience, redevelopment expertise, and local market knowledge to identify opportunities often overlooked by traditional brokerage firms.
 
@@ -155,9 +155,9 @@ Preferred publications for inspiration:
 
 ## Key Differentiators
 
-CREIG is not a traditional brokerage.
+Buy SC Properties is not a traditional brokerage.
 
-CREIG has experience:
+Buy SC Properties has experience:
 
 - Buying properties
 - Selling properties

@@ -1,7 +1,9 @@
-# Carolina Real Estate & Investment Group — Website
+# Buy SC Properties: Website
 
-A six-page marketing website for Carolina Real Estate & Investment Group, a South
-Carolina firm led by Jimmy Skipper and Mary Anne Eubank. The site presents the firm
+The marketing website for Buy SC Properties (buyscproperties.com), led by Jimmy
+Skipper and Mary Anne Eubank. Brand rule: the public brand is Buy SC Properties
+everywhere. Carolina Real Estate Investment Group LLC appears only as the small
+brokerage line in each page footer, next to Mary Anne's license #148399. The site presents the firm
 across residential and commercial markets statewide, showcases current properties,
 and captures leads.
 
@@ -25,16 +27,19 @@ Navigation is consistent across all pages. The "Properties" menu is a dropdown w
 
 ## How to view
 
-Every page is a single self-contained HTML file. All images, fonts, and styles are
-embedded directly in the file (images are base64-encoded), so there are **no external
-files to manage and nothing to install**.
+Each page is a plain HTML file. Photos live in the `images/` folder as separate,
+compressed files (they used to be embedded inside each page, which made pages
+7 to 12 MB). Pages now weigh about 20 to 40 KB plus their photos, and photos below
+the top of each page load only as a visitor scrolls to them.
 
-- To preview: double-click any `.html` file to open it in a web browser.
-- Start with `index.html` — the navigation links connect all six pages.
+- To preview locally, open the folder with any simple web server, or just push a
+  branch: Vercel builds a preview link for every branch automatically.
+- When adding a photo, save it in `images/` (about 1920 px wide at most, JPG) and
+  point the page's `<img src="images/...">` at it. Please do not paste photos into
+  the HTML as base64 again.
 
-Because images are embedded, the files are large (for-rent.html is the biggest at
-~18 MB since it carries the most property photos). This is normal and keeps the site
-fully portable.
+`vercel.json` sends the old `residential.html` address to For Sale and lets
+browsers cache photos for a year.
 
 ---
 
